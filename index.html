@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#102824" />
+  <meta name="description" content="蝶映穗城陀螺仪闪光海报" />
+  <title>蝶映穗城</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="experience">
+    <header class="masthead">
+      <div class="brand-lockup">
+        <p class="kicker">GYROSCOPE FLASH POSTER</p>
+        <h1>蝶映穗城</h1>
+      </div>
+
+      <button class="motion-button" id="enableMotion" type="button" aria-pressed="false">
+        <span class="motion-button__dot" aria-hidden="true"></span>
+        <span id="buttonLabel">开启陀螺仪</span>
+      </button>
+    </header>
+
+    <section class="stage" aria-label="蝶映穗城互动闪光海报">
+      <div class="poster-frame" id="posterFrame">
+        <div class="poster-card" id="posterCard">
+          <div class="poster-image poster-image--base" aria-hidden="true"></div>
+          <div class="poster-image poster-image--far" aria-hidden="true"></div>
+          <div class="poster-image poster-image--mid" aria-hidden="true"></div>
+          <div class="poster-image poster-image--lift-a" aria-hidden="true"></div>
+          <div class="poster-image poster-image--lift-b" aria-hidden="true"></div>
+          <div class="poster-image poster-image--near" aria-hidden="true"></div>
+          <div class="depth-shadow" aria-hidden="true"></div>
+          <div class="chromatic-glow" aria-hidden="true"></div>
+          <div class="specular-light specular-light--wide" aria-hidden="true"></div>
+          <div class="specular-light specular-light--sharp" aria-hidden="true"></div>
+          <div class="iridescent-film" aria-hidden="true"></div>
+          <div class="micro-grain" aria-hidden="true"></div>
+          <div class="edge-light" aria-hidden="true"></div>
+        </div>
+        <p class="interaction-hint" id="interactionHint">移动鼠标或倾斜手机，清晰主体 · 适量重影 · 强化景深</p>
+      </div>
+    </section>
+
+    <section class="palette" aria-labelledby="paletteTitle">
+      <div class="palette-heading">
+        <p class="section-index">01</p>
+        <h2 id="paletteTitle">配色系统</h2>
+      </div>
+
+      <div class="swatches">
+        <article class="swatch" style="--swatch:#D47C34">
+          <span class="swatch__chip" aria-hidden="true"></span>
+          <div><strong>暖橙</strong><code>#D47C34</code></div>
+        </article>
+        <article class="swatch" style="--swatch:#519989">
+          <span class="swatch__chip" aria-hidden="true"></span>
+          <div><strong>青绿</strong><code>#519989</code></div>
+        </article>
+        <article class="swatch" style="--swatch:#EDB843">
+          <span class="swatch__chip" aria-hidden="true"></span>
+          <div><strong>金黄</strong><code>#EDB843</code></div>
+        </article>
+        <article class="swatch" style="--swatch:#5AB4E7">
+          <span class="swatch__chip" aria-hidden="true"></span>
+          <div><strong>湖蓝</strong><code>#5AB4E7</code></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
